@@ -1,22 +1,17 @@
-# Hi, I'm Hasan 👋
+### Hi, I'm Hasan Emre (Ethan) 👋
 
-Robotics Technology student at **Eskişehir Technical University**, building a foundation in software development.
+Robotics & AI Technology student building **n8n AI automation workflows**, **custom Model Context Protocol (MCP) servers**, and **Python / C# developer tools**.
 
-## 🔭 What I'm working on
-- Learning **C#** and object-oriented programming
-- Studying **machine learning, AI and data science**
-- Building portfolio projects (see below)
+#### Featured Open-Source Projects
+- **[ai-automation-and-mcp-demos](https://github.com/Hasanemre121/ai-automation-and-mcp-demos)** — 3 importable n8n AI workflows (lead qualification, support triage, KPI digest), a working Python JSON-RPC 2.0 MCP server for Claude Desktop & Cursor, and a pre-launch `.env` security audit script.
+- **[study-performance-analyzer](https://github.com/Hasanemre121/study-performance-analyzer)** — C# command-line data analysis tool with ML.NET regression.
+- **[expense-tracker](https://github.com/Hasanemre121/expense-tracker)** — Console expense tracker built with C#, .NET 10, EF Core, and SQLite.
 
-## 📂 Projects
-- [**Expense Tracker**](https://github.com/Hasanemre121/expense-tracker): console app with C#, .NET 10, EF Core, SQLite and xUnit tests
-- [**Study Performance Analyzer**](https://github.com/Hasanemre121/study-performance-analyzer): data analysis tool with ML.NET regression (synthetic sample data)
+#### Tech Stack
+`Python` · `n8n` · `Model Context Protocol (MCP)` · `C# / .NET` · `REST APIs & Webhooks` · `OpenAI / Claude APIs`
 
-## 🛠️ Tech
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![ML.NET](https://img.shields.io/badge/ML.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-
-## 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/hasan-emre/)
+#### Hire Me on Fiverr
+- [Custom n8n AI Workflows & Agents](http://www.fiverr.com/s/kX89lGy)
+- [Custom MCP Servers (Claude / ChatGPT / Cursor)](http://www.fiverr.com/s/bk01Kpa)
+- [Fix & Optimize Existing n8n Workflows](http://www.fiverr.com/s/p3wW378)
+- [Debug & Stabilize Vibe-Coded Apps (Cursor / Lovable / Bolt)](http://www.fiverr.com/s/kX8d25o)
